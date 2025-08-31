@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" class=""><head><script>window.livecodes = window.livecodes || {};</script><title>DeepAI Code Snippet</title><meta name="title" content="DeepAI Code Snippet"><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><style id="__livecodes_styles__">/* layer: preflights */
+*,::before,::after{--un-rotate:0;--un-rotate-x:0;--un-rotate-y:0;--un-rotate-z:0;--un-scale-x:1;--un-scale-y:1;--un-scale-z:1;--un-skew-x:0;--un-skew-y:0;--un-translate-x:0;--un-translate-y:0;--un-translate-z:0;--un-pan-x: ;--un-pan-y: ;--un-pinch-zoom: ;--un-scroll-snap-strictness:proximity;--un-ordinal: ;--un-slashed-zero: ;--un-numeric-figure: ;--un-numeric-spacing: ;--un-numeric-fraction: ;--un-border-spacing-x:0;--un-border-spacing-y:0;--un-ring-offset-shadow:0 0 rgb(0 0 0 / 0);--un-ring-shadow:0 0 rgb(0 0 0 / 0);--un-shadow-inset: ;--un-shadow:0 0 rgb(0 0 0 / 0);--un-ring-inset: ;--un-ring-offset-width:0px;--un-ring-offset-color:#fff;--un-ring-width:0px;--un-ring-color:rgb(147 197 253 / 0.5);--un-blur: ;--un-brightness: ;--un-contrast: ;--un-drop-shadow: ;--un-grayscale: ;--un-hue-rotate: ;--un-invert: ;--un-saturate: ;--un-sepia: ;--un-backdrop-blur: ;--un-backdrop-brightness: ;--un-backdrop-contrast: ;--un-backdrop-grayscale: ;--un-backdrop-hue-rotate: ;--un-backdrop-invert: ;--un-backdrop-opacity: ;--un-backdrop-saturate: ;--un-backdrop-sepia: ;}::backdrop{--un-rotate:0;--un-rotate-x:0;--un-rotate-y:0;--un-rotate-z:0;--un-scale-x:1;--un-scale-y:1;--un-scale-z:1;--un-skew-x:0;--un-skew-y:0;--un-translate-x:0;--un-translate-y:0;--un-translate-z:0;--un-pan-x: ;--un-pan-y: ;--un-pinch-zoom: ;--un-scroll-snap-strictness:proximity;--un-ordinal: ;--un-slashed-zero: ;--un-numeric-figure: ;--un-numeric-spacing: ;--un-numeric-fraction: ;--un-border-spacing-x:0;--un-border-spacing-y:0;--un-ring-offset-shadow:0 0 rgb(0 0 0 / 0);--un-ring-shadow:0 0 rgb(0 0 0 / 0);--un-shadow-inset: ;--un-shadow:0 0 rgb(0 0 0 / 0);--un-ring-inset: ;--un-ring-offset-width:0px;--un-ring-offset-color:#fff;--un-ring-width:0px;--un-ring-color:rgb(147 197 253 / 0.5);--un-blur: ;--un-brightness: ;--un-contrast: ;--un-drop-shadow: ;--un-grayscale: ;--un-hue-rotate: ;--un-invert: ;--un-saturate: ;--un-sepia: ;--un-backdrop-blur: ;--un-backdrop-brightness: ;--un-backdrop-contrast: ;--un-backdrop-grayscale: ;--un-backdrop-hue-rotate: ;--un-backdrop-invert: ;--un-backdrop-opacity: ;--un-backdrop-saturate: ;--un-backdrop-sepia: ;}
+/* layer: default */
+.border-collapse{border-collapse:collapse;}
+[border~="\31 "]{border-width:1px;}
+
+*, ::before, ::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+* {
+  --tw-ring-inset: var(--tw-empty,/*!*/ /*!*/);
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgba(59, 130, 246, 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+}
+:root {
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+  tab-size: 4;
+}
+:-moz-focusring {
+  outline: 1px dotted ButtonText;
+}
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+::moz-focus-inner {
+  border-style: none;
+  padding: 0;
+}
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+  height: auto;
+}
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+[type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+abbr[title] {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+body {
+  margin: 0;
+  font-family: inherit;
+  line-height: inherit;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  font-family: ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";
+  line-height: 1.5;
+}
+button, select {
+  text-transform: none;
+}
+button, [type='button'], [type='reset'], [type='submit'] {
+  -webkit-appearance: button;
+}
+button {
+  background-color: transparent;
+  background-image: none;
+}
+button, [role="button"] {
+  cursor: pointer;
+}
+h3 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+}
+input, button, select, textarea {
+  font-family: inherit;
+  font-size: 100%;
+  line-height: 1.15;
+  margin: 0;
+  padding: 0;
+  line-height: inherit;
+  color: inherit;
+}
+input::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+input::webkit-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+input::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+input:-ms-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+input::-ms-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+textarea {
+  resize: vertical;
+}
+textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+textarea::webkit-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+textarea:-ms-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+textarea::-ms-input-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:root, :host {
+  --font-sans: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  --default-font-family: var(--font-sans);
+  --default-font-feature-settings: var(--font-sans--font-feature-settings);
+  --default-font-variation-settings: var(--font-sans--font-variation-settings);
+  --default-mono-font-family: var(--font-mono);
+  --default-mono-font-feature-settings: var(--font-mono--font-feature-settings);
+  --default-mono-font-variation-settings: var(--font-mono--font-variation-settings);
+}
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+*, :after, :before, ::backdrop {
+  box-sizing: border-box;
+  border: 0 solid;
+  margin: 0;
+  padding: 0;
+}
+::file-selector-button {
+  box-sizing: border-box;
+  border: 0 solid;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  opacity: 1;
+  background-color: #0000;
+  border-radius: 0;
+  margin-inline-end: 4px;
+  appearance: button;
+}
+html, :host {
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  line-height: 1.5;
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+  font-feature-settings: var(--default-font-feature-settings, normal);
+  font-variation-settings: var(--default-font-variation-settings, normal);
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  line-height: inherit;
+}
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+a {
+  color: inherit;
+  -webkit-text-decoration: inherit;
+  text-decoration: inherit;
+}
+b, strong {
+  font-weight: bolder;
+}
+code, kbd, samp, pre {
+  font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+  font-feature-settings: var(--default-mono-font-feature-settings, normal);
+  font-variation-settings: var(--default-mono-font-variation-settings, normal);
+  font-size: 1em;
+}
+small {
+  font-size: 80%;
+}
+sub, sup {
+  vertical-align: baseline;
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+}
+sub {
+  bottom: -.25em;
+}
+sup {
+  top: -.5em;
+}
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:-moz-focusring {
+  outline: auto;
+}
+progress {
+  vertical-align: baseline;
+}
+summary {
+  display: list-item;
+}
+ol, ul, menu {
+  list-style: none;
+}
+img, svg, video, canvas, audio, iframe, embed, object {
+  vertical-align: middle;
+  display: block;
+}
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+button, input, select, optgroup, textarea {
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  opacity: 1;
+  background-color: #0000;
+  border-radius: 0;
+}
+:where(select:is([multiple], [size])) optgroup {
+  font-weight: bolder;
+}
+:where(select:is([multiple], [size])) optgroup option {
+  padding-inline-start: 20px;
+}
+::placeholder {
+  opacity: 1;
+  color: currentColor;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  ::placeholder {
+    color: color-mix(in oklab, currentColor 50%, transparent);
+  }
+}
+textarea {
+  resize: vertical;
+}
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-date-and-time-value {
+  min-height: 1lh;
+  text-align: inherit;
+}
+::-webkit-datetime-edit {
+  display: inline-flex;
+  padding-block: 0;
+}
+::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+::-webkit-datetime-edit-year-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-month-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-day-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-hour-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-minute-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-second-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-millisecond-field {
+  padding-block: 0;
+}
+::-webkit-datetime-edit-meridiem-field {
+  padding-block: 0;
+}
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+button, input:where([type="button"], [type="reset"], [type="submit"]) {
+  appearance: button;
+}
+::-webkit-inner-spin-button {
+  height: auto;
+}
+::-webkit-outer-spin-button {
+  height: auto;
+}
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none !important;
+}</style><script src="https://livecodes.io/livecodes/lang-python-wasm-script.244b165fea07788db6e85b872a834a24.js"></script><script src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js" async=""></script><script type="importmap">{
+  "imports": {}
+}</script></head><body><script type="text/python">// Predefined admin users
+const adminUsers = {
+  "Ankit M": "0009",
+  "Anup T": "0009",
+  "Amit L": "0009",
+  "Firm": "0009"
+};
+
+// State variables
+let currentUser = null;
+let isAdmin = false;
+
+// Utility functions for local storage
+function saveUsers(users) {
+  localStorage.setItem('users', JSON.stringify(users));
+}
+
+function getUsers() {
+  let users = localStorage.getItem('users');
+  return users ? JSON.parse(users) : {};
+}
+
+function saveWorkLogs(logs) {
+  localStorage.setItem('workLogs', JSON.stringify(logs));
+}
+
+function getWorkLogs() {
+  let logs = localStorage.getItem('workLogs');
+  return logs ? JSON.parse(logs) : [];
+}
+
+// Show Register Form
+function showRegister() {
+  document.getElementById('main-content').innerHTML = `
+    <h3>Register</h3>
+    <form id="registerForm">
+      Name: <input type="text" id="regName" required /><br/>
+      User ID: <input type="text" id="regUserId" required /><br/>
+      Password: <input type="password" id="regPassword" required /><br/>
+      <button type="submit">Register</button>
+    </form>`;
+  document.getElementById('registerForm').onsubmit = registerUser;
+}
+
+function registerUser(e) {
+  e.preventDefault();
+  const name = document.getElementById('regName').value.trim();
+  const userId = document.getElementById('regUserId').value.trim();
+  const password = document.getElementById('regPassword').value.trim();
+  let users = getUsers();
+  if(users[userId]){
+    alert("UserID already exists.");
+    return;
+  }
+  users[userId] = { name, password };
+  saveUsers(users);
+  alert("Registration successful. Please login.");
+  showLogin();
+}
+
+// Show Login Form
+function showLogin() {
+  document.getElementById('main-content').innerHTML = `
+    <h3>Login</h3>
+    <form id="loginForm">
+      Login as: 
+      <select id="loginType">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+      </select><br/>
+      User ID: <input type="text" id="loginUserId" required /><br/>
+      Password: <input type="password" id="loginPassword" required /><br/>
+      <button type="submit">Login</button>
+    </form>`;
+  document.getElementById('loginForm').onsubmit = loginUser;
+}
+
+function loginUser(e) {
+  e.preventDefault();
+  const userId = document.getElementById('loginUserId').value.trim();
+  const password = document.getElementById('loginPassword').value.trim();
+  const loginType = document.getElementById('loginType').value;
+  if(loginType === 'admin') {
+    if(adminUsers[userId] === password) {
+      currentUser = { userId, name: userId };
+      isAdmin = true;
+      showAdminDashboard();
+    } else {
+      alert('Invalid Admin credentials.');
+    }
+  } else {
+    const users = getUsers();
+    if(users[userId] && users[userId].password === password) {
+      currentUser = { userId, name: users[userId].name };
+      isAdmin = false;
+      showUserDashboard();
+    } else {
+      alert('Invalid User credentials.');
+    }
+  }
+}
+
+// Show Work Log Management for Users
+function showUserDashboard() {
+  document.getElementById('main-content').innerHTML = `
+    <h3>Welcome, ${currentUser.name}</h3>
+    <button onclick="showWorkLogForm()">Add Work Log</button>
+    <button onclick="viewWorkLogs()">View My Work Logs</button>
+    <button onclick="logout()">Logout</button>`;
+}
+
+// Show Admin Dashboard
+function showAdminDashboard() {
+  document.getElementById('main-content').innerHTML = `
+    <h3>Admin Panel</h3>
+    <button onclick="viewAllWorkLogs()">View All Work Logs</button>
+    <button onclick="generateReport()">Generate Report</button>
+    <button onclick="logout()">Logout</button>`;
+}
+
+// Logout
+function logout() {
+  currentUser = null;
+  isAdmin = false;
+  showLogin();
+}
+
+// Work Log Form
+function showWorkLogForm() {
+  // Generate dropdown options dynamically
+  const areaOptions = ["Accounting", "Taxation", "GST", "TDS", "Income tax", "Audit", "Other"];
+  const partnerOptions = ["Amit L", "Ankit M", "Anup T", "Firm"];
+  const workTypeOptions = ["Assigned", "Unassigned"];
+
+  // Nature of Work options based on area (initially empty)
+  const natureOptions = {
+    "Accounting": ["Data Entry & Vouching", "Ledger Scrutiny", "Bank Reconciliation", "Finalisation of Accounts", "Other"],
+    "Taxation": ["Direct Tax Compliance", "Income Tax Return Filing", "Tax Audit (Form 3CD)", "Assessment / Scrutiny Support", "Other"],
+    "GST": ["GST Return Filing (GSTR-1, 3B, Annual)", "GST Reconciliation (2A/2B vs Books)", "GST Audit & Certification", "GST Notices / Assessment Reply", "Other"],
+    "TDS": ["TDS Calculation & Deduction", "TDS Return Filing (24Q, 26Q, etc.)", "Form 16 / 16A Preparation", "TDS Compliance Review", "Other"],
+    "Income tax": ["Income Tax Return Filing", "Tax Audit (Form 3CD)", "Assessment / Scrutiny Support", "Direct Tax Compliance", "Other"],
+    "Audit": ["Statutory Audit", "Internal Audit", "Tax Audit", "Concurrent / Stock / Revenue Audit", "Other"],
+    "Other": ["Consulting", "Advisory Services", "Compliance Review", "Documentation", "Meeting with partner"]
+  };
+
+  // Date input with event to auto-calculate day of week
+  // Time spent input to convert minutes to hours
+  // Remarks validation for "Other"
+  
+  let formHTML = `
+    <h3>Add Work Log</h3>
+    <form id="workLogForm">
+      Date: <input type="date" id="workDate" required /><br/>
+      Client: <input type="text" id="clientName" required /><br/>
+      Partner: <select id="partner">${partnerOptions.map(p => `<option>${p}</option>`).join('')}</select><br/>
+      Area of Work: <select id="areaOfWork" onchange="populateNatureOfWork()">${areaOptions.map(a => `<option>${a}</option>`).join('')}</select><br/>
+      Nature of Work: <select id="natureOfWork"></select><br/>
+      Work Type: <select id="workType">${workTypeOptions.map(w => `<option>${w}</option>`).join('')}</select><br/>
+      Assignment received from: <input type="text" id="assignmentFrom" /><br/>
+      Travelling Via: <select id="travelVia">
+        <option>Auto</option>
+        <option>Metro</option>
+        <option>Bus</option>
+        <option>Self</option>
+      </select><br/>
+      Travelling Expenses (Rs): <input type="number" id="travelExpenses" min="0" /><br/>
+      Other Expenses (Rs): <input type="number" id="otherExpenses" min="0" /><br/>
+      Other Expenses Remarks: <input type="text" id="expensesRemarks" /><br/>
+      Time Spent (Minutes): <input type="number" id="timeMinutes" min="0" required /><br/>
+      Remarks: <textarea id="remarks"></textarea><br/>
+      <button type="submit">Save</button>
+    </form>`;
+  
+  document.getElementById('main-content').innerHTML = formHTML;
+
+  // Populate Nature of Work based on selected Area
+  populateNatureOfWork();
+
+  document.getElementById('workLogForm').onsubmit = saveWorkLog;
+}
+
+// Populate Nature of Work dropdown based on Area
+function populateNatureOfWork() {
+  const area = document.getElementById('areaOfWork').value;
+  const natureSelect = document.getElementById('natureOfWork');
+  const options = {
+    "Accounting": ["Data Entry & Vouching", "Ledger Scrutiny", "Bank Reconciliation", "Finalisation of Accounts", "Other"],
+    "Taxation": ["Direct Tax Compliance", "Income Tax Return Filing", "Tax Audit (Form 3CD)", "Assessment / Scrutiny Support", "Other"],
+    "GST": ["GST Return Filing (GSTR-1, 3B, Annual)", "GST Reconciliation (2A/2B vs Books)", "GST Audit & Certification", "GST Notices / Assessment Reply", "Other"],
+    "TDS": ["TDS Calculation & Deduction", "TDS Return Filing (24Q, 26Q, etc.)", "Form 16 / 16A Preparation", "TDS Compliance Review", "Other"],
+    "Income tax": ["Income Tax Return Filing", "Tax Audit (Form 3CD)", "Assessment / Scrutiny Support", "Direct Tax Compliance", "Other"],
+    "Audit": ["Statutory Audit", "Internal Audit", "Tax Audit", "Concurrent / Stock / Revenue Audit", "Other"],
+    "Other": ["Consulting", "Advisory Services", "Compliance Review", "Documentation", "Meeting with partner"]
+  };
+  let optionsHTML = '';
+  options[area].forEach(opt => {
+    optionsHTML += `<option>${opt}</option>`;
+  });
+  natureSelect.innerHTML = optionsHTML;
+  
+  // Show remark input if "Other" is selected in Nature of Work
+  natureSelect.onchange = () => {
+    if (natureSelect.value === 'Other') {
+      document.getElementById('remarks').required = true;
+    } else {
+      document.getElementById('remarks').required = false;
+    }
+  };
+}
+
+// Save Work Log
+function saveWorkLog(e) {
+  e.preventDefault();
+  const logs = getWorkLogs();
+  const log = {
+    date: document.getElementById('workDate').value,
+    dayOfWeek: new Date(document.getElementById('workDate').value).toLocaleString('en-US', { weekday: 'long' }),
+    client: document.getElementById('clientName').value,
+    partner: document.getElementById('partner').value,
+    area: document.getElementById('areaOfWork').value,
+    nature: document.getElementById('natureOfWork').value,
+    workType: document.getElementById('workType').value,
+    assignmentFrom: document.getElementById('assignmentFrom').value,
+    travelVia: document.getElementById('travelVia').value,
+    travelExpenses: parseFloat(document.getElementById('travelExpenses').value) || 0,
+    otherExpenses: parseFloat(document.getElementById('otherExpenses').value) || 0,
+    expensesRemarks: document.getElementById('expensesRemarks').value,
+    timeMinutes: parseInt(document.getElementById('timeMinutes').value),
+    hours: (parseInt(document.getElementById('timeMinutes').value) / 60).toFixed(2),
+    remarks: document.getElementById('remarks').value,
+    userName: currentUser.name
+  };
+  logs.push(log);
+  saveWorkLogs(logs);
+  alert('Work log saved.');
+  viewWorkLogs();
+}
+
+// View User's Work Logs
+function viewWorkLogs() {
+  const logs = getWorkLogs().filter(log => log.userName === currentUser.name);
+  let tableHTML = `
+    <table border="1" style="width:100%; border-collapse: collapse;">
+      <tr>
+        <th>Date</th>
+        <th>Day</th>
+        <th>Client</th>
+        <th>Partner</th>
+        <th>Area</th>
+        <th>Nature</th>
+        <th>Hours</th>
+        <th>Work Type</th>
+        <th>Remarks</th>
+        <th>Travel Via</th>
+        <th>Travelling Rs</th>
+        <th>Other Expenses Rs</th>
+        <th>Expenses Remarks</th>
+        <th>Actions</th>
+      </tr>`;
+  logs.forEach((log, index) => {
+    tableHTML += `
+      <tr>
+        <td>${log.date}</td>
+        <td>${log.dayOfWeek}</td>
+        <td>${log.client}</td>
+        <td>${log.partner}</td>
+        <td>${log.area}</td>
+        <td>${log.nature}</td>
+        <td>${log.hours}</td>
+        <td>${log.workType}</td>
+        <td>${log.remarks}</td>
+        <td>${log.travelVia}</td>
+        <td>${log.travelExpenses}</td>
+        <td>${log.otherExpenses}</td>
+        <td>${log.expensesRemarks}</td>
+        <td>
+          <button onclick="editLog(${index})">Edit</button>
+          <button onclick="deleteLog(${index})">Delete</button>
+          <button onclick="duplicateLog(${index})">Duplicate</button>
+        </td>
+      </tr>`;
+  });
+  tableHTML += `</table>`;
+  document.getElementById('main-content').innerHTML = `
+    <h3>Your Work Logs</h3>
+    ${tableHTML}
+    <button onclick="showUserDashboard()">Back</button>`;
+}
+
+// Placeholder functions for Edit, Delete, Duplicate
+function deleteLog(index) {
+  let logs = getWorkLogs();
+  logs.splice(index,1);
+  saveWorkLogs(logs);
+  viewWorkLogs();
+}
+
+function editLog(index) {
+  // Implement edit logic similar to form
+  // Load selected log data into form for editing
+}
+
+function duplicateLog(index) {
+  let logs = getWorkLogs();
+  const log = getWorkLogs()[index];
+  logs.push({ ...log });
+  saveWorkLogs(logs);
+  viewWorkLogs();
+}
+
+// Generate Reports (Admin)
+function generateReport() {
+  alert('Report feature to be implemented.');
+}
+
+// Show functions for different views
+function showForgetPassword() {
+  alert('Forget Password feature to be implemented.');
+}</script></body></html>
